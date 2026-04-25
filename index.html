@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Creates Music — Studio Hub</title>
+<style>
+:root{--bg:#0a0a12;--card:#1a1a2e;--border:rgba(255,255,255,0.08);--text:#e8eaf6;--muted:#8b90b3;--accent:#f7d06a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;padding:0 0 60px}
+.hero{background:linear-gradient(135deg,#1a0020,#0d0025,#150020);border-bottom:1px solid var(--border);padding:40px 24px;text-align:center}
+.hero h1{font-size:2rem;font-weight:800;background:linear-gradient(135deg,#f7d06a,#f07ca0);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.hero p{color:var(--muted);font-size:.9rem}
+.grid{max-width:960px;margin:32px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+a.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:var(--text);transition:transform .15s,border-color .15s}
+a.card:hover{transform:translateY(-2px);border-color:rgba(247,208,106,.4)}
+.card h3{font-size:.9rem;font-weight:600;margin-bottom:4px}
+.card p{font-size:.75rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>She Creates Music</h1>
+<p>music.shecreates.dev — Music production studio & tools</p>
+</div>
+<div class="grid">
+<a class="card" href="music-studio.html"><h3>Music Studio</h3><p>Browser-based music production studio</p></a>
+</div>
+</body>
+</html>
